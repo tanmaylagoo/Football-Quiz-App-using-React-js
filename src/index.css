@@ -1,0 +1,7 @@
+*{
+  margin:0;
+}
+body{
+  height:100vh;
+  background-image: linear-gradient(#06cde7,#121ca7);
+}
